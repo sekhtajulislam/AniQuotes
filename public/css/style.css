@@ -1,0 +1,46 @@
+
+body{
+    background-image: url("/img/ab5e68c032422b78444f7a44a6dfbdce.jpg");
+    background-repeat: no-repeat;
+   background-size: cover;
+    
+}
+h1{
+    padding-top: 20px;
+    text-align: center;
+    font-size: 2.5rem;
+    font-family: "Wellfleet",sans-serif;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column ;
+    height: 80vh;
+    gap: 20px;
+    
+}
+
+.quotes{
+background-color: rgba(240, 248, 255, 0.496);
+font-family: "Roboto",sans-serif;
+min-width: 500px;
+padding: 20px;
+border-radius: 5px;
+color: rgb(0, 48, 73);
+font-size: 15px;
+}
+
+button{
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    border: none;
+    background-color: orange;
+    color: white;
+    font-size: 18px;
+}
+
+button:hover{
+    color: rgb(0, 48, 73);
+}
